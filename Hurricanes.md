@@ -15,23 +15,40 @@ It should contain:
 	*canned fruits, soups, ready-to-eat canned meats, peanut butter, bread, cereal, oatmeal, crackers, pet food (IF YOU HAVE A PET: DON'T EAT THIS!!!), etc.
 
 *cell phone or portable, windup radio
+
 *important documents (wills, insurance records, medical records)
+
 *extra clothing (preferably waterproof)
+
 *cash, LOTS of it!
+
 *personal hygiene products
+
 *blankets and sleeping bags
+
 *First aid kit 
 	*(tweezers, pocket/utility knife, bandages, gauze, disinfectant wipes, etc.)	
+
 *cooking utensils 
+
 *matches or firelighter (make sure these are waterproof or in a watertight bag!)
+
 *disposable utensils
+
 *flashlight with extra batteries
+
 *rolls of heavy plastic or heavy duty plastic bags
+
 *bleach, hand sanitizer, liquid hand soap 
+
 *life vests, whistles, and flares
+
 *hand-operated can opener
+
 *shovels 
+
 *heavy rope
+
 *insect repellant
 
 2. Evacuate as soon as the local officials tell you! Don't wait until the last minute!
