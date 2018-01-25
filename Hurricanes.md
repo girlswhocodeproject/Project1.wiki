@@ -12,7 +12,8 @@
 It should contain:
 *WATER (one gallon per person, a week's supply)
 *Non-perishable foods that don't need to be cooked  
-	*canned fruits, soups, ready-to-eat canned meats, peanut butter, bread, cereal, oatmeal, crackers, pet food (IF YOU HAVE A PET DONT EAT THIS!!!), etc.
+	*canned fruits, soups, ready-to-eat canned meats, peanut butter, bread, cereal, oatmeal, crackers, pet food (IF YOU HAVE A PET: DON'T EAT THIS!!!), etc.
+
 *cell phone or portable, windup radio
 *important documents (wills, insurance records, medical records)
 *extra clothing (preferably waterproof)
