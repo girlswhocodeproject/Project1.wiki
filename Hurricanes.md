@@ -52,5 +52,6 @@ It should contain:
 *insect repellant
 
 2. Evacuate as soon as the local officials tell you! Don't wait until the last minute!
+
 3. Protect your home! 
 	Even if you don't live close to the coast, make sure to keep your house protected by trimming any low hanging branches, fixing any broken doors or windows, and making sure the foundation is stable.
