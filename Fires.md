@@ -39,6 +39,9 @@
 <p>*Don’t go back inside for anything.</p>
 <p>*Call 9-1-1. Provide your address with the complete and precise street name (e.g. is it Sunset Street, Sunset Circle, Sunset Boulevard?) and the nearest cross street.</p>
 
+<p>******************************</p>
+Special thanks to: http://prevention1st.org/7-simple-steps-for-fire-safety/
+
 
 </body>
 </html>
