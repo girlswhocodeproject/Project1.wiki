@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title> Welcome to the Natural Disaster Simulator! </title>
+<title> 
+Welcome to the Natural Disaster Simulator! </title>
 </head>
 <body>
 <hl>Experience all natural disasters through games!</hl>
