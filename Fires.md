@@ -5,7 +5,7 @@
 </head>
 <body>
 
-<h1>Fires can be extremely dangerous!</h1>
+<h1><p>Fires can be extremely dangerous!</p></h1>
 <p>Prevent fires in your own home. Play these games and learn how to stay safe in an emergency fire!</p>
 
 <img src="http://www.servproindianapolisnorth.com/FranchiseContent/NewsPhotos/3049-f40213c1-50bc-4539-b68d-447b23715fdb.jpg" alt="http://www.servproindianapolisnorth.com/FranchiseContent/NewsPhotos/3049-f40213c1-50bc-4539-b68d-447b23715fdb.jpg" width="304" height="242">
