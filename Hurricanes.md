@@ -6,9 +6,7 @@
 <body>
 
 <h1>A Deadly Tropical Storm</h1>
-
-<img src="pulpitrock.jpg" alt="Mountain View" width="500" height="377">
-
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwji0pXD4oPZAhXH1xQKHYKgAPAQjRwIBw&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHurricane_Fran_sept_1996.jpg&psig=AOvVaw3LTKOJpAUV68ZsBdRzt0eo&ust=1517541969910982)
 <p>Hurricanes are one of the deadliest and costliest natural disasters. There are roughly 85 hurricanes a year, but not all of them cause as much damage as Hurricane Katrina which killed 1,836 people and cost $100 BILLION in property damage. In order to be prepared for the disaster, for you never know when it might strike, you should follow the advice below.
 
 1. Create a hurricane kit
