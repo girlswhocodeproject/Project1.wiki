@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
 <head>
 <title>Page Title</title>
@@ -17,8 +18,7 @@
 
 5. Water (one gallon per person for at least 3 days)
 
-<img ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjLxfbA3oPZAhXF0RQKHf0uDFMQjRx6BAgAEAY&url=https%3A%2F%2Fwww.flickr.com%2Fphotos%2Fhikarukazushime%2F5551051993&psig=AOvVaw2avH6swHHufqh6S5hXfgk_&ust=1517540812944815)<!DOCTYPE html>
-
+<img ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjLxfbA3oPZAhXF0RQKHf0uDFMQjRx6BAgAEAY&url=https%3A%2F%2Fwww.flickr.com%2Fphotos%2Fhikarukazushime%2F5551051993&psig=AOvVaw2avH6swHHufqh6S5hXfgk_&ust=1517540812944815)>
 
 With these tips, you can be better prepared for when an earthquake strikes.
 
