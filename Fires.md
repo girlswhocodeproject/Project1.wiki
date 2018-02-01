@@ -25,11 +25,11 @@
 <p>******************************</p>
 <p>Remember these tips to stay safe during a fire:</p>
 
-<p>1. Install a smoke alarm. One working smoke alarm on each floor is better, and one working smoke alarm inside every sleeping area is best. Ionization smoke alarms respond best to flaming fires, and photoelectric to smoldering fires.</p>
+<p>1. Install a smoke alarm. One working smoke alarm in each bedroom is best, or at least one per floor.</p>
 
-<p>2. Press the test button on your smoke alarm to make sure it’s still working, even if it’s hard-wired or has long-life batteries.</p>
+<p>2. Regularly test that your fire alarm is still working.</p>
 
-<p>2. Plan and practice a home fire drill. Make sure everyone in your home knows what to do when the alarm sounds.</p>
+<p>2. Plan and practice a home fire drill. Make sure everyone in your home knows how to follow the plan to keep you all safe!</p>
 
 <p>******************************</p>
 <p>Call a family meeting to ensure that you have a plan to:</p>
