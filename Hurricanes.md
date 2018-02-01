@@ -6,50 +6,53 @@
 <body>
 
 <h1>A Deadly Tropical Storm</h1>
+![](https://commons.wikimedia.org/wiki/File:Hurricane_Fran_sept_1996.jpg)
 <p>Hurricanes are one of the deadliest and costliest natural disasters. There are roughly 85 hurricanes a year, but not all of them cause as much damage as Hurricane Katrina which killed 1,836 people and cost $100 BILLION in property damage. In order to be prepared for the disaster, for you never know when it might strike, you should follow the advice below.
 
 1. Create a hurricane kit
 It should contain:
-*WATER (one gallon per person, a week's supply)
-*Non-perishable foods that don't need to be cooked such as:
-canned fruits, soups, ready-to-eat canned meats, peanut butter, bread, cereal, oatmeal, crackers, pet food (IF YOU HAVE A PET: DON'T EAT THIS!!!), etc.
+     *WATER (one gallon per person, a week's supply)
+     
+     * Non-perishable foods that don't need to be cooked such as:
+      canned fruits, soups, ready-to-eat canned meats, peanut butter, bread, cereal, oatmeal, crackers, pet food (IF YOU 
+      HAVE A PET: DON'T EAT THIS!!!), etc.
 
-*cell phone or portable, windup radio
+     *cooler for storing food in 
 
-*important documents (wills, insurance records, medical records)
+     *cell phone or portable, windup radio
 
-*extra clothing (preferably waterproof)
+     *important documents (wills, insurance records, medical records)
 
-*cash, LOTS of it!
+     *extra clothing (preferably waterproof)
 
-*personal hygiene products
+     *cash, LOTS of it! (at least $200)
 
-*blankets and sleeping bags
+     *personal hygiene products (toilet paper, shampoo, toothpaste, bath sponge, soap, etc.)
 
-*First aid kit 
-	*(tweezers, pocket/utility knife, bandages, gauze, disinfectant wipes, etc.)	
+     *blankets and sleeping bags
 
-*cooking utensils 
+     * First aid kit
+	    (tweezers, pocket/utility knife, bandages, gauze, disinfectant wipes, etc.)
+       	
+     *cooking utensils 
 
-*matches or firelighter (make sure these are waterproof or in a watertight bag!)
+     *matches or firelighter (make sure these are waterproof or in a watertight bag!)
 
-*disposable utensils
+     *disposable utensils
 
-*flashlight with extra batteries
+     *flashlight with extra batteries
 
-*rolls of heavy plastic or heavy duty plastic bags
+     *rolls of heavy plastic or heavy duty plastic bags
+     
+     *life vests, whistles, and flares
 
-*bleach, hand sanitizer, liquid hand soap 
+     *hand-operated can opener
 
-*life vests, whistles, and flares
+     *shovels 
 
-*hand-operated can opener
+     *heavy rope
 
-*shovels 
-
-*heavy rope
-
-*insect repellant
+     *insect repellant
 
 2. Evacuate as soon as the local officials tell you! Don't wait until the last minute!
 
