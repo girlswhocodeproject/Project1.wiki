@@ -11,9 +11,9 @@
 1. Create a hurricane kit
 It should contain:
     
-     *WATER (one gallon per person, a week's supply)
+     *water (one gallon per person, a week's supply)
      
-     *Non-perishable foods that don't need to be cooked such as:
+     *non-perishable foods that don't need to be cooked such as:
       canned fruits, soups, ready-to-eat canned meats, peanut butter, bread, cereal, oatmeal, crackers, pet food (IF YOU 
       HAVE A PET: DON'T EAT THIS!!!), etc.
 
@@ -31,7 +31,7 @@ It should contain:
 
      *blankets and sleeping bags
 
-     * First aid kit
+     *first aid kit
 	    (tweezers, pocket/utility knife, bandages, gauze, disinfectant wipes, etc.)
        	
      *cooking utensils 
