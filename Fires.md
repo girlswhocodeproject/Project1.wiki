@@ -15,11 +15,11 @@
 <p>******************************</p>      
 <p>*Remember these tips to prevent fires in your own home:*</p>
 
-<p>1. Turn off portable space heaters when you leave the room or go to sleep. Heating equipment is the source of an additional 24% of home fire fatalities.</p>
+<p>1. Turn off portable space heaters when you aren't using them. Heating equipment is the source of an additional 24% of home fire fatalities.</p>
 
-<p>2. Turn off the stove if you have to answer the phone or leave the room. Cooking equipment is the source of 15% of home fire fatalities, and by far the leading cause of home fire injuries.</p>
+<p>2. Turn off the stove if you have to leave the room. Cooking equipment is a leading source of home fire injuries!</p>
 
-<p>3. Put away matches or lighters in a high cabinet or locked drawer, out of sight and reach of children. Children under age 5 are eight times more likely to die in a fire caused by playing with a heat source than are older children and adults.</p>
+<p>3. Keep matches and lighters out of reach of children, especially under the age of 5.</p>
 
 
 <p>******************************</p>
