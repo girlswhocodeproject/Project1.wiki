@@ -32,12 +32,12 @@
 <p>2. Plan and practice a home fire drill. Make sure everyone in your home knows what to do when the alarm sounds.</p>
 
 <p>******************************</p>
-<p>Make sure everyone in your family knows how to:</p>
+<p>Call a family meeting to ensure that you have a plan to:</p>
 
-<p>*Get out right away.</p>
-<p>*Go directly to your meeting place. Choose a meeting place in front of your home or where firefighters can see you.</p>
-<p>*Don’t go back inside for anything.</p>
-<p>*Call 9-1-1. Provide your address with the complete and precise street name (e.g. is it Sunset Street, Sunset Circle, Sunset Boulevard?) and the nearest cross street.</p>
+<p>*Get out right away!</p>
+<p>*Go directly to your meeting place, where firefighters can see you clearly.</p>
+<p>*Don't go back inside for anything! This is too risky!</p>
+<p>*Call 9-1-1 immediately! Provide your precise address.</p>
 
 <p>******************************</p>
 Special thanks to: http://prevention1st.org/7-simple-steps-for-fire-safety/
