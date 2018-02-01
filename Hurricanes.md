@@ -6,7 +6,6 @@
 <body>
 
 <h1>A Deadly Tropical Storm</h1>
-![](https://commons.wikimedia.org/wiki/File:Hurricane_Fran_sept_1996.jpg)
 <p>Hurricanes are one of the deadliest and costliest natural disasters. There are roughly 85 hurricanes a year, but not all of them cause as much damage as Hurricane Katrina which killed 1,836 people and cost $100 BILLION in property damage. In order to be prepared for the disaster, for you never know when it might strike, you should follow the advice below.
 
 1. Create a hurricane kit
