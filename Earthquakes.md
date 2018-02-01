@@ -17,6 +17,9 @@
 4. A basic tool kit (shovels,)
 
 5. Water (one gallon per person for at least 3 days)
+
+With these tips, you can be better prepared for when an earthquake strikes.
+
 Sources:
 https://www.wikihow.com/Prepare-for-an-Earthquake
 
