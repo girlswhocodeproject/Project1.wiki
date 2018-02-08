@@ -7,7 +7,7 @@
 <h1>FLOODS<h1>
 <img src = "https://upload.wikimedia.org/wikipedia/commons/3/3d/KatrinaNewOrleansFlooded_edit2.jpg" width = "400" height = "450">
 <p>
-Flooding occurs when an overflow of water occurs on land that is dry. Flooding can happen with only a few inches of water or massive amounts of snowfall. Flooding can happen for a variety of different reasons. It can happen for both long and short periods of time. Some floods occur without any warning, and are aptly named flash floods.
+Flooding happens when an overflow of water occurs on land that is normally dry. Flooding can happen with only a few inches of water or massive amounts of snowfall. Flooding can happen for a variety of different reasons. It can happen for both long and short periods of time. Some floods occur without any warning, and are aptly named flash floods.
 
 
 What to do:
