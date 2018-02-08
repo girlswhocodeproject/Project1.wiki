@@ -10,14 +10,14 @@
 
 <p>Hurricanes are one of the deadliest and costliest natural disasters. There are roughly 85 hurricanes a year, but not all of them cause as much damage as Hurricane Katrina which killed 1,836 people and cost $100 BILLION in property damage. In order to be prepared for the disaster, for you never know when it might strike, you should follow the advice below.
 
-1. Create a hurricane kit.
+1. Create a hurricane kit. 
 It should contain:
     
      *water (one gallon per person, a week's supply)
      
      *non-perishable foods that don't need to be cooked such as:
       canned fruits, soups, ready-to-eat canned meats, peanut butter, bread, cereal, oatmeal, crackers, pet food (IF YOU 
-      HAVE A PET: DON'T EAT THIS!!!), etc.
+      HAVE A PET: DON'T EAT THIS!!!), lots of Halloween candy, etc.
 
      *cooler for storing food in 
 
@@ -46,7 +46,7 @@ It should contain:
 
      *rolls of heavy plastic or heavy duty plastic bags
      
-     *life vests, whistles, and flares
+     *life vests, whistles, and flares (Be careful not to light your hair on fire! or your clothes...)
 
      *hand-operated can opener
 
@@ -54,9 +54,14 @@ It should contain:
 
      *heavy rope
 
-     *insect repellant
+     *prescription medicine (inhalers, allergy medicine, Tylenol, etc.) 
+
+     *insect repellant (For those nasty misquotes!) 
+
+     *board games, funny cat pictures, or other activities to keep yourself from dying from boredom (if you bring 
+      Monopoly, make sure to bring extra money so you can help yourself... wink wink)
 
 2. Evacuate as soon as the local officials tell you! Don't wait until the last minute!
-
+<img src="https://pixabay.com/en/hurricane-evacuation-route-arrow-43880/"width=300 height=400>
 3. Protect your home! 
 	Even if you don't live close to the coast, make sure to keep your house protected by trimming any low hanging branches, fixing any broken doors or windows, and making sure the foundation is stable.
