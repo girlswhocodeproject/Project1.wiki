@@ -4,9 +4,9 @@
 
 </head>
 <body>
-<body style = "background-color: Green,">
+<body style = "background-color: Blue,">
 <h1>Heading</h1>
-<p>paragraph</p>
+
 Hi
 
 
