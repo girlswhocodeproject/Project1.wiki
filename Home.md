@@ -10,7 +10,7 @@ Learn about and experience all natural disasters through games and more!</hl>
 
 <img src="https://www.google.com/urlsa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjZxNyFr5XZAhVMvhQKHXLvC5EQjRx6BAgAEAY&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHaiti_earthquake_damage.jpg&psig=AOvVaw2Urs32fb7zyv0JilQbRppd&ust=1518146414768994"> 
 
-<img src="http://www.theprepperjournal.com/wp-content/uploads/2016/11/NaturalDisasters.jpg" alt="Natural Disasters" width="500" height="600">
+<img src="http://www.theprepperjournal.com/wp-content/uploads/2016/11/NaturalDisasters.jpg" alt="Natural Disasters" width="400" height="250">
 
 </body>
 </html>
