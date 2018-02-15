@@ -15,4 +15,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Active_Margin.svg/2000px-Active_Margin.svg.png" alt="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Active_Margin.svg/2000px-Active_Margin.svg.png" width="304" height="242">
 
 
-Special thanks to: http://www.earthtimes.org/encyclopaedia/environmental-issues/natural-disasters/
+
+<p> 
+
+Special thanks to: http://www.earthtimes.org/encyclopaedia/environmental-issues/natural-disasters/ </p>
