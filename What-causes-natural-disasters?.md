@@ -18,4 +18,6 @@
 
 <p> 
 
+REMEMBER: YOU CAN NEVER BE TOO PREPARED!!!
+
 Special thanks to: http://www.earthtimes.org/encyclopaedia/environmental-issues/natural-disasters/ </p>
