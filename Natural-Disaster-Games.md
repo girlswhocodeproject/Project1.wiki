@@ -1,5 +1,7 @@
 <p>Here are some fun games to practice your learning! These are from Scratch, all credits go there.</p>
 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPq4Bal9XBG4GxpIJ_X7ODHvth0KABmTRxqZyqLd4pHz6dxB0z" alt="games" width="400" height="250">
+
       <iframe allowtransparency="true" width="485" height="402" src="//scratch.mit.edu/projects/embed/199905744/?autostart=false" frameborder="0" allowfullscreen></iframe>
 
       <iframe allowtransparency="true" width="485" height="402" src="//scratch.mit.edu/projects/embed/204184543/?autostart=false" frameborder="0" allowfullscreen></iframe>
