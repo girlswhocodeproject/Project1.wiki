@@ -6,7 +6,8 @@
 <body>
 
 <h1>A Deadly Tropical Storm</h1>
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Hurricane_Fran_sept_1996.jpg" alt="https://upload.wikimedia.org/wikipedia/commons/8/8b/Hurricane_Fran_sept_1996.jpg" width="450" height="400">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Hurricane_Fran_sept_1996.jpg"
+alt="https://upload.wikimedia.org/wikipedia/commons/8/8b/Hurricane_Fran_sept_1996.jpg" width="450" height="400">
 
 <p>Hurricanes are one of the deadliest and costliest natural disasters. There are roughly 85 hurricanes a year, but not all of them cause as much damage as Hurricane Katrina which killed 1,836 people and cost $100 BILLION in property damage. In order to be prepared for the disaster, for you never know when it might strike, you should follow the advice below.
 
@@ -62,7 +63,6 @@ It should contain:
       Monopoly, make sure to bring extra money so you can help yourself... wink wink)
 
 2. Evacuate as soon as the local officials tell you! Don't wait until the last minute!
-<img src="https://pixabay.com/en/hurricane-evacuation-route-arrow-43880/"
-alt=https://pixabay.com/en/hurricane-evacuation-route-arrow-43880/" width=300 height=400>
+<img src="https://pixabay.com/en/hurricane-evacuation-route-arrow-43880/"alt="https://pixabay.com/en/hurricane-evacuation-route-arrow-43880/" width=300 height=400>
 3. Protect your home! 
 	Even if you don't live close to the coast, make sure to keep your house protected by trimming any low hanging branches, fixing any broken doors or windows, and making sure the foundation is stable.
