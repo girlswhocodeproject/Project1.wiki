@@ -18,7 +18,7 @@ Living in California, it is essential to prepare for future earthquakes. "An ear
 
 3. A first aid kit 
 
-4. A basic tool kit (shovels,)
+4. A basic tool kit 
 
 5. Water (one gallon per person for at least 3 days)
 
