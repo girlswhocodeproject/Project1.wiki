@@ -4,6 +4,7 @@
 
 </head>
 <body>
+<h1> Home </h1>
 
 <hl>Welcome to the official Natural Disaster Prep Website!
 Learn about and experience all natural disasters through games and more!</hl>
