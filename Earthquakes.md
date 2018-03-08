@@ -4,6 +4,7 @@
 
 </head>
 <body>
+<body style ="background-color: Blue;">
 
 <h1>Preparing for Earthquakes</h1>
 
