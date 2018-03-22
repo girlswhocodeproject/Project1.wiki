@@ -16,7 +16,9 @@ Click on the following to go to our pages. </p>
 <p> Earthquakes </p>
 </div >
 
-
+<a href="default.asp">
+  <img src="http://www.theprepperjournal.com/wp-content/uploads/2016/11/NaturalDisasters.jpg" alt="Natural Disasters" width="400" height="250";border:0;">
+</a>
 
 </body>
 </html>
