@@ -12,7 +12,7 @@ Learn about and experience all natural disasters through games and more!</hl>
 Click on the following to go to our pages. 
 <div style="background-color:#2a60b7;color:PowederBlue;padding:10px;'>
 <p> Earthquakes </p>
-</div > </p>
+</div >
 
 
 <img src="http://www.theprepperjournal.com/wp-content/uploads/2016/11/NaturalDisasters.jpg" alt="Natural Disasters" width="400" height="250">
