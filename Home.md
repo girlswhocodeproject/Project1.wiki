@@ -16,7 +16,5 @@ Click on the following to go to our pages. </p>
 <p> Earthquakes </p>
 </div >
 
-<a href="#earthquakes">earthquakes</a>
-
 </body>
 </html>
