@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
- Fires 
+<h1> Fires </h1>
 </head>
 <body>
 
