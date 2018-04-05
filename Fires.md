@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Fires</title>
+<title> Fires </title>
 </head>
 <body>
 
