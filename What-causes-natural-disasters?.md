@@ -1,4 +1,5 @@
 <p>Natural disasters are caused by 3 main things:
+https://www.quizlife.com/sites/acquia_prod/files/quiz_icon/NaturalDisasters.jpg
 
 1. The movement of Earth's plates
           - These are sudden and unexpected
