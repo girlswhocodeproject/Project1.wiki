@@ -1,3 +1,6 @@
+<img src="https://www.quizlife.com/sites/acquia_prod/files/quiz_icon/NaturalDisasters.jpg" alt="https://www.quizlife.com/sites/acquia_prod/files/quiz_icon/NaturalDisasters.jpg">
+
+
 <p>Natural disasters are caused by 3 main things:
 
 <img src="https://www.quizlife.com/sites/acquia_prod/files/quiz_icon/NaturalDisasters.jpg" alt="https://www.quizlife.com/sites/acquia_prod/files/quiz_icon/NaturalDisasters.jpg">
