@@ -13,6 +13,8 @@ Learn about and experience all natural disasters through games and more!</hl>
 <p>Natural disasters can happen anytime and anywhere. From flooding to earthquakes to snowstorms, these disasters are harmful to the communities. In order to be prepared, here are a few tips and info to help you know what to do. Let's go!
 Click on the following to go to our pages. </p>
 <div style="background-color:#2a60b7;color:PowderBlue;padding:10px;'>
+
+<b> Click on the different links to learn about how to prepare for natural disasters! </b>
 <p> Earthquakes </p>
 </div >
 
