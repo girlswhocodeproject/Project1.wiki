@@ -14,6 +14,8 @@ Learn about and experience all natural disasters through games and more!</hl>
 Click on the following to go to our pages.
 
 <b> Click on the different links to learn about how to prepare for natural disasters! </b>
+
+<a href= https://github.com/girlswhocodeproject/Project1/wiki/Fires/_edit </a>
  </p>
 <div style="background-color:#2a60b7;color:PowderBlue;padding:10px;'>
 <p> Earthquakes </p>
